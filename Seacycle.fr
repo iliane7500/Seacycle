@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SeaCycle – Dépollution littorale</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7fa;
+      color: #1f2937;
+    }
+    header {
+      background: linear-gradient(135deg, #0ea5e9, #0284c7);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      max-width: 700px;
+      margin: 15px auto 0;
+      font-size: 1.1rem;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #0284c7;
+    }
+    footer {
+      background: #0f172a;
+      color: #cbd5f5;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 0.9rem;
+    }
+    .cta {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .cta a {
+      background: #0ea5e9;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SeaCycle</h1>
+    <p>Une application mobile intelligente pour lutter contre la pollution plastique sur les littoraux et valoriser les déchets marins.</p>
+  </header>
+
+  <section>
+    <div class="grid">
+      <div class="card">
+        <h3>Le concept</h3>
+        <p>SeaCycle permet aux citoyens et aux pêcheurs de collecter des déchets plastiques et des filets de pêche abandonnés sur les plages et dans les ports.</p>
+      </div>
+      <div class="card">
+        <h3>Le rôle de l’IA</h3>
+        <p>L’utilisateur photographie le déchet. L’intelligence artificielle identifie le matériau, estime la quantité et enregistre la localisation GPS.</p>
+      </div>
+      <div class="card">
+        <h3>Logistique & recyclage</h3>
+        <p>Une équipe logistique est alertée pour récupérer les déchets, qui sont ensuite triés, recyclés ou intégrés dans des filières de réemploi.</p>
+      </div>
+      <div class="card">
+        <h3>Récompenses</h3>
+        <p>Les utilisateurs gagnent des points en fonction de la quantité collectée, convertibles en bons, réductions ou euros.</p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <a href="#">Télécharger l’application (bientôt disponible)</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 – SeaCycle • Projet de dépollution littorale et d’innovation écologique
+  </footer>
+
+</body>
+</html>
